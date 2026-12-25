@@ -64,5 +64,168 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vertical Insure is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://www.nasdaqprivatemarket.com/
+Vertical Insure, Inc. is an embedded insurance company that helps software platforms launch and scale insurance offerings inside their own products, from implementation through claims and customer support. Its developer platform offers a REST API (with a published OpenAPI specification), a drop-in JavaScript offer component with React and Vue packages, webhooks, test and live credentials, and a Partner Portal. It serves verticals such as sports and registrations, events, travel, rentals, education, construction, legal software and associations.
+
+**Areas:** Company · Insurance · Embedded Insurance · Insurtech · Vertical SaaS · Payments · Webhooks
+
+## Vertical Insure on APIs.io
+
+Everything profiled for Vertical Insure is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vertical-insure/](https://apis.io/providers/vertical-insure/)** — or go straight to one of the APIs or properties below.
+
+### APIs (12)
+
+- [Vertical Insure Customer API](https://apis.io/apis/vertical-insure/vertical-insure-customer-api/) — Endpoints for various customer operations.
+- [Vertical Insure Document Signatures API](https://apis.io/apis/vertical-insure/vertical-insure-document-signatures-api/) — Create and retrieve document signing submissions for quotes
+- [Vertical Insure Events API](https://apis.io/apis/vertical-insure/vertical-insure-events-api/) — Retrieve information about events
+- [Vertical Insure Partner API](https://apis.io/apis/vertical-insure/vertical-insure-partner-api/) — Endpoints for various partner operations.
+- [Vertical Insure Policies API](https://apis.io/apis/vertical-insure/vertical-insure-policies-api/) — Retrieve information about policies
+- [Vertical Insure Products API](https://apis.io/apis/vertical-insure/vertical-insure-products-api/) — Get details and criteria for quoting and issuing policies for insurance products.
+- [Vertical Insure Purchase & Bind Policies API](https://apis.io/apis/vertical-insure/vertical-insure-purchase-bind-policies-api/) — Purchase and bind policies for insurance products.
+- [Vertical Insure Quotes API](https://apis.io/apis/vertical-insure/vertical-insure-quotes-api/) — Request quotes for insurance products.
+- [Vertical Insure Reports API](https://apis.io/apis/vertical-insure/vertical-insure-reports-api/) — Retrieve reporting data for your platform.
+- [Vertical Insure Room Block Protection API](https://apis.io/apis/vertical-insure/vertical-insure-room-block-protection-api/) — The Room Block Protection API from Vertical Insure, for room block protection.
+- [Vertical Insure Uploads API](https://apis.io/apis/vertical-insure/vertical-insure-uploads-api/) — Upload supporting documents or third-party policies.
+- [Vertical Insure Webhooks API](https://apis.io/apis/vertical-insure/vertical-insure-webhooks-api/) — Subscribe to events published by the Vertical Insure API
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Vertical Insure Webhooks](https://apis.io/asyncapis/vertical-insure/vertical-insure-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Vertical Insure Agentic Access](https://apis.io/agentic-access/vertical-insure/vertical-insure-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PolicyDTO_CollectiblesInsurancePolicyAttributesV2_](https://apis.io/schemas/vertical-insure/vertical-insure-policy-dto-collectibles-insurance-policy-attributes-v2/)
+- [PolicyDTO_EventDepositCancellationPolicyAttributes_](https://apis.io/schemas/vertical-insure/vertical-insure-policy-dto-event-deposit-cancellation-policy-attributes/)
+- [PolicyDTO_EventExhibitorLiabilityPolicyAttributes_](https://apis.io/schemas/vertical-insure/vertical-insure-policy-dto-event-exhibitor-liability-policy-attributes/)
+- [PolicyDTO_EventHostLiabilityRentalCoveragePolicyAttributes_](https://apis.io/schemas/vertical-insure/vertical-insure-policy-dto-event-host-liability-rental-coverage-policy-attributes/)
+- [PolicyDTO_RegistrationCancellationPolicyAttributes_](https://apis.io/schemas/vertical-insure/vertical-insure-policy-dto-registration-cancellation-policy-attributes/)
+- [Policy_PolicyAttributes_](https://apis.io/schemas/vertical-insure/vertical-insure-policy-policy-attributes/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vertical Insure Context](https://apis.io/jsonld/vertical-insure/vertical-insure-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Vertical Insure Openapi Overlay](https://apis.io/overlays/vertical-insure/vertical-insure-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vertical Insure API Rules](https://apis.io/rules/vertical-insure/vertical-insure-rules/)
+
+#### Security (4)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Vertical Insure Authentication](https://apis.io/security/vertical-insure/vertical-insure-authentication/)
+- [Vertical Insure Domain Security](https://apis.io/security/vertical-insure/vertical-insure-domain-security/)
+- [Vertical Insure Trust Center](https://apis.io/security/vertical-insure/vertical-insure-trust-center/)
+- [Vertical Insure Vulnerability Disclosure](https://apis.io/security/vertical-insure/vertical-insure-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Vertical Insure Plans Pricing](https://apis.io/plans/vertical-insure/vertical-insure-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Vertical Insure Rate Limits](https://apis.io/rate-limits/vertical-insure/vertical-insure-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://verticalinsure.com/)
+- [Documentation](https://docs.verticalinsure.com/)
+- [Getting started](https://docs.verticalinsure.com/)
+- [API reference](https://docs.verticalinsure.com/api)
+- [Support](https://verticalinsure.com/contact-us/)
+- [Blog](https://verticalinsure.com/insights/)
+- [Security](https://verticalinsure.com/vulnerability-disclosure)
+- [Compliance](https://trust.verticalinsure.com/)
+- [Trust centre](https://trust.verticalinsure.com/)
+- [Terms of service](https://verticalinsure.com/legal/terms-and-conditions/)
+- [Privacy policy](https://verticalinsure.com/legal/privacy-policy/)
+- [Status](https://status.verticalinsure.com/)
+
+## API Evangelist rating
+
+**Kin Score 66.3** — strong · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 65.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 45.2 |
+| Developer ergonomics | 77.9 |
+| Access clarity | 40.4 |
+
+**Agent readiness 51.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 31.6** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vertical-insure/](https://apis.io/providers/vertical-insure/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Vertical Insure: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vertical-insure/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
